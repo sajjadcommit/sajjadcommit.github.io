@@ -16,7 +16,7 @@ timezone: America/New_York
 
 title: sajjadcommit # the main title
 
-tagline: A text-focused Jekyll theme # it will display as the subtitle
+tagline: Gathering learning nectar across F5, automation & security—committed to digital memory. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Personal engineering runbook and study log covering F5 BIG-IP (DNS, LTM, etc.),
@@ -100,7 +100,7 @@ theme_mode: # [light | dark]
 cdn:
 
 # the avatar on sidebar, support local or CORS resources
-avatar:
+avatar: /assets/img/avatar.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
