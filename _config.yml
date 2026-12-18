@@ -16,7 +16,7 @@ timezone: America/New_York
 
 title: sajjadcommit # the main title
 
-tagline: Gathering learning nectar across F5, automation & security—committed to digital memory. # it will display as the subtitle
+tagline: F5, automation & security nectar—committed to digital memory. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
   Personal engineering runbook and study log covering F5 BIG-IP (DNS, LTM, etc.),
