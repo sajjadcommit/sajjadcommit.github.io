@@ -1,0 +1,15 @@
+---
+---
+
+@import 'main';
+
+#sidebar .profile-wrapper {
+  height: auto;
+  min-height: 15rem;
+  margin-bottom: 1.5rem;
+}
+
+#sidebar .site-subtitle {
+  max-height: none;
+  overflow: visible;
+}
