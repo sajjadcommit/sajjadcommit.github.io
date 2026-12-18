@@ -63,7 +63,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: # fill in your GoatCounter ID
+    id: sajjadcommit # fill in your GoatCounter ID, + 18-DEC-2026
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
@@ -77,7 +77,7 @@ analytics:
 
 # Page views settings
 pageviews:
-  provider: # now only supports 'goatcounter'
+  provider: sajjadcommit # now only supports 'goatcounter', + 18-DEC-2026
 
 # Prefer color scheme setting.
 #
