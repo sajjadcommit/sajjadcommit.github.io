@@ -1,4 +1,4 @@
-﻿{
+{
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.formatOnSave": true,
   "files.associations": {
@@ -27,5 +27,19 @@
       "comments": false,
       "strings": false
     }
-  }
+  },
+  "frontMatter.content.pageFolders": [
+    {
+      "title": "All Posts",
+      "path": "[[workspace]]/_posts"
+    },
+    {
+      "title": "dns",
+      "path": "[[workspace]]/_posts/f5-big-ip/dns"
+    },
+    {
+      "title": "meta",
+      "path": "[[workspace]]/_posts/meta"
+    }
+  ]
 }
