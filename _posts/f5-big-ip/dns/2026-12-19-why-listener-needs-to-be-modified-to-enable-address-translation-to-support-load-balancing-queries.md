@@ -1,5 +1,5 @@
 ---
-title: "When to Enable Address Translation on F5 BIG-IP DNS Listeners"
+title: "When to Enable Address Translation on F5 BIG-IP DNS Listener"
 description: "Why BIG-IP DNS listeners drop or fail to load balance DNS queries to backend pool members until Address Translation is enabled—and how packet flow changes."
 date: 2026-12-19 04:15:00 -0500
 categories: [F5 BIG-IP, DNS]
