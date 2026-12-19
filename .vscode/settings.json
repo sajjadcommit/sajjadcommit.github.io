@@ -8,7 +8,7 @@
   "pasteImage.basePath": "${projectRoot}",
   "pasteImage.forceUnixStyleSeparator": true,
   "pasteImage.prefix": "/",
-  "pasteImage.namePrefix": "${currentFileNameWithoutExt}-",
+  "pasteImage.namePrefix": "",
   "cSpell.words": [
     "sajjadcommit",
     "chirpy",
