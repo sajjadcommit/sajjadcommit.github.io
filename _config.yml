@@ -19,18 +19,18 @@ title: sajjadcommit # the main title
 tagline: F5, automation & security nectar—committed to digital memory. # it will display as the subtitle
 
 description: >- # used by seo meta and the atom feed
-  Personal engineering runbook and study log covering F5 BIG-IP (DNS, LTM, etc.),
-  Ansible & Python automation, iControl REST etc. etc.
+  Personal engineering runbook and study log covering F5 BIG-IP (DNS, LTM, APM), Ansible & Python automation, and iControl REST.
+
 
 # Fill in the protocol & hostname for your site.
 # E.g. 'https://username.github.io', note that it does not end with a '/'.
 url: "https://sajjadcommit.is-a.dev"
 
 github:
-  username: github_username # change to your GitHub username
+  username: sajjadcommit # change to your GitHub username
 
 twitter:
-  username: twitter_username # change to your Twitter username
+  username: # change to your Twitter username
 
 social:
   # Change to your full name.
@@ -48,7 +48,7 @@ social:
 
 # Site Verification Settings
 webmaster_verifications:
-  google: # fill in your Google verification code
+  google: fF99awP_dSxXcXfBrW1u47K1JhiVB0gUY91Wus_auGM # fill in your Google verification code
   bing: # fill in your Bing verification code
   alexa: # fill in your Alexa verification code
   yandex: # fill in your Yandex verification code
@@ -63,7 +63,7 @@ analytics:
   google:
     id: # fill in your Google Analytics ID
   goatcounter:
-    id: sajjadcommit # fill in your GoatCounter ID, + 18-DEC-2026
+    id: sajjadcommit # fill in your GoatCounter ID, +MAS 18-DEC-2026
   umami:
     id: # fill in your Umami ID
     domain: # fill in your Umami domain
@@ -77,7 +77,7 @@ analytics:
 
 # Page views settings
 pageviews:
-  provider: sajjadcommit # now only supports 'goatcounter', + 18-DEC-2026
+  provider: goatcounter # now only supports 'goatcounter', +MAS 18-DEC-2026
 
 # Prefer color scheme setting.
 #
@@ -104,7 +104,7 @@ avatar: /assets/img/avatar.png
 
 # The URL of the site-wide social preview image used in SEO `og:image` meta tag.
 # It can be overridden by a customized `page.image` in front matter.
-social_preview_image: # string, local or CORS resources
+social_preview_image: /assets/img/avatar.png # string, local or CORS resources +MAS 19-DEC-2026
 
 # boolean type, the global switch for TOC in posts.
 toc: true
