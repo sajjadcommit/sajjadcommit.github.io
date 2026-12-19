@@ -56,7 +56,7 @@ flowchart LR
 5. Click **Update**.
 
 <!-- Paste your Listener Advanced Configuration screenshot here using Ctrl + Alt + V -->
-
+![](/assets/img/posts/2026-12-19-why-listener-needs-to-be-modified-to-enable-address-translation-to-support-load-balancing-queries/2026-12-19-why-listener-needs-to-be-modified-to-enable-address-translation-to-support-load-balancing-queries-2026-12-19-04-46-08.png)
 ### Option B: `tmsh` CLI
 Inspect the current Listener settings and enable address translation directly:
 
