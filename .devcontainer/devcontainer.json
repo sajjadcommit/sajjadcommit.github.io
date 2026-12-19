@@ -22,7 +22,14 @@
         "stylelint.vscode-stylelint",
         "yzhang.markdown-all-in-one",
         // Git
-        "mhutchie.git-graph"
+        "mhutchie.git-graph",
+        // Custom Blogging & F5 Extensions
+        "eliostruyf.vscode-front-matter",
+        "mushan.vscode-paste-image",
+        "streetsidesoftware.code-spell-checker",
+        "redhat.vscode-yaml",
+        "bitwisecook.tcl-lsp",
+        "eamodio.gitlens"
       ]
     }
   }
