@@ -1,0 +1,23 @@
+<style>
+  /* Alternate between raised-wing frame and resting frame twice on hover */
+  @keyframes beeWingFlapTwice {
+    0%   { content: url('/assets/img/avatar-hover.png'); transform: scale(1.03); }
+    22%  { content: url('/assets/img/avatar-hover.png'); transform: scale(1.07) rotate(-2deg); }
+    45%  { content: url('/assets/img/avatar.png');       transform: scale(1.04) rotate(1deg); }
+    68%  { content: url('/assets/img/avatar-hover.png'); transform: scale(1.07) rotate(-2deg); }
+    90%  { content: url('/assets/img/avatar.png');       transform: scale(1.05) rotate(0deg); }
+    100% { content: url('/assets/img/avatar-hover.png'); transform: scale(1.05); }
+  }
+
+  #avatar {
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+  }
+
+  #avatar:hover {
+    box-shadow: 0 0 0 2px rgba(200, 16, 46, 0.35);
+  }
+
+  #avatar:hover img {
+    animation: beeWingFlapTwice 0.8s steps(1, end) forwards;
+  }
+</style>
