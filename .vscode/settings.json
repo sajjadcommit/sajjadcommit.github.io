@@ -28,22 +28,14 @@
       "strings": false
     }
   },
-  "frontMatter.content.pageFolders": [
-  {
-    "title": "Drafts",
-    "path": "[[workspace]]/_drafts"
-  },
-  {
-    "title": "All Posts",
-    "path": "[[workspace]]/_posts"
-  },
-  {
-    "title": "dns",
-    "path": "[[workspace]]/_posts/f5-big-ip/dns"
-  },
-  {
-    "title": "meta",
-    "path": "[[workspace]]/_posts/meta"
-  }
-]
+    "frontMatter.content.pageFolders": [
+    {
+      "title": "Drafts",
+      "path": "[[workspace]]/_drafts"
+    },
+    {
+      "title": "Posts",
+      "path": "[[workspace]]/_posts"
+    }
+  ]
 }
